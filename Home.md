@@ -25,3 +25,6 @@ Take as many images with different directions of light as you can. The more imag
 
 ### Issues:
 Since this is more like prototype code rather than production code and was for a course project it is sloppy. If you are trying to get it working, then here are a few things you should look out for. Make sure you crop a SQUARE when selecting the mask. To do this use SHIFT+CLICK and DRAG. The shift is important since it will let you select square regions instead of the default rectangular region. Sometimes the specular spot might appear outside of the cornea region or may not appear at alive you errors. If you open up or view the loaded_data variable and manually change the values to the correct values then it should work. An easy way to check is to inspect the camera_dir variable. This contains all the found light directions. If your matrix has couplex numbers, it is incorrect. try to find the images that give your complex numbers and remove or correct them. 
+
+# More information on the technique
+Please refer to our project report. This will help you understand what is going on under the hood! Thanks for reading and getting this far!
