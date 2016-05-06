@@ -2,7 +2,7 @@
 _Image credits - yale dataset 2_
 
 Running the matlab code: 
-Use preProcessImages to preprocess your dataset. 
+Use preProcessImages.m to preprocess your dataset. 
 When you run the script the following happens:
 
 1. An image of the first file is presented, select the region of the face so the image can crop accordingly. You need to select a square image so you need to use **SHIFT + CLICK and DRAG** to select a rectangular image. 
